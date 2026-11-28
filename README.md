@@ -1,6 +1,10 @@
+## November 28 - private company integration checkpoint
+
+The private company's Command Center showed one healthy authorized Hermes gateway and an available CEO route. Its latest cycle reported stagnation and no active executive assignments at the checkpoint. This observation concerns the private integration. [Dashboard checkpoint](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
+
 ## November 21 - private company integration: first customer focus and scheduler verification
 
-The separate private company integration added a first-customer scorecard and repaired a scheduler crash when gateway admission is blocked. Two scheduled wakes verified that the private scheduler records the refusal with zero model calls. Gateway admission and the first verified paid customer remain open. This is an integration status update. The implementation lives in the private company workspace. [Evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
+The separate private company integration added a first-customer scorecard and repaired a scheduler crash when gateway admission is blocked. Two scheduled wakes verified that the private scheduler records the refusal with zero model calls. Gateway admission and the first verified paid customer were open at that checkpoint. This is an integration status update. The implementation lives in the private company workspace. [Evidence](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/FIRST_CUSTOMER_AND_ADMISSION_2026-11-21.md).
 
 ## November 20 - private company integration: marketplace orders and a growth engine
 
