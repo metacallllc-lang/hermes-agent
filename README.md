@@ -1,3 +1,7 @@
+## December 11 - private company integration update
+
+No fork code changed. The private company now runs Hermes v1.0.0; after the update it disabled the plugins the update had enabled and re-registered its gateway. It added a guard that reloads the gateway when its governance plugin fails to load at boot. [Operations update](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/OPERATIONS_UPDATE_2026-12-11.md).
+
 ## November 28 - private company integration checkpoint
 
 The private company's Command Center showed one healthy authorized Hermes gateway and an available CEO route. Its latest cycle reported stagnation and no active executive assignments at the checkpoint. This observation concerns the private integration. [Dashboard checkpoint](https://github.com/metacallllc-lang/hermes-autonomous-company/blob/main/evidence/VEXO_DASHBOARD_CHECKPOINT_2026-11-28.md).
